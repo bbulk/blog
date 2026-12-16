@@ -17,7 +17,8 @@ jobs:
       - name: Generate Roq Site
         uses: quarkiverse/quarkus-roq@v1.1
         with:
-          github-token: ${{ secrets.GITHUB_TOKEN }}   # Used to automatically get the GitHub Pages url
+          java-version: "27"                          # the action installs 21 by default; the pom needs 27
+          site-url: https://blog.bbulk.dev            # fixed, so the build never uses the github.io address
   deploy:
     environment:
       name: github-pages

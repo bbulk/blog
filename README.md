@@ -10,7 +10,7 @@ next to `index.md` in the same folder. Post bodies are never parsed as Qute (`si
 
 ## Running
 
-Without the Roq CLI (JDK 25):
+Without the Roq CLI (JDK 27):
 
 ```bash
 ./mvnw quarkus:dev                                               # dev mode with live reload on http://localhost:8080
