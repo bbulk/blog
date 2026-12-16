@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<div class="with-sidebar">
+  {#include partials/sidebar /}
+  <main class="with-sidebar__content">
+    {#insert /}
+  </main>
+</div>

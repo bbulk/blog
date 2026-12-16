@@ -1,0 +1,24 @@
+---
+layout: main
+---
+{@io.quarkiverse.roq.frontmatter.runtime.model.DocumentPage page}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<article class="post">
+  <hr class="rule">
+  <div class="post__title-row">
+    <h1 class="post__title">{=page.title}</h1>
+    <div class="post__share">
+      <button class="post__share-button" type="button" data-copy-url="{=page.url.absolute}" title="Copy link to this post" aria-label="Copy link to this post">
+        <svg class="icon post__share-icon"><use href="#icon-share"></use></svg>
+        <svg class="icon post__share-done"><use href="#icon-check"></use></svg>
+      </button>
+      <span class="post__share-status" role="status"></span>
+    </div>
+  </div>
+  <div class="post__published">Published: {=page.date.format('MMMM d, yyyy')}</div>
+  {#include partials/post-tags tags=page.data.tags class="post__tags" /}
+  <div class="post__body">
+    {#insert /}
+  </div>
+  {#include partials/footer /}
+</article>

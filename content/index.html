@@ -1,0 +1,37 @@
+---
+title: Ben's Java Blog
+description: This is my personal blog. All things Java and related framworks and tools! Take a look at my latest blog posts!
+image: ben.png
+layout: default
+body-class: is-home
+---
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<main class="home">
+  <div class="home__start">
+    <section class="home__intro">
+      <div class="home__welcome">
+        <h1 class="home__title">Welcome!</h1>
+        {#include partials/social-links /}
+      </div>
+      <p class="home__text">My name is Ben and my blog is primarily about Java and Java related tools and frameworks.</p>
+      <div class="home__actions">
+        <a class="button" href="{=site.url('blog-overview/')}">See all blog posts</a>
+      </div>
+
+      <h2 class="home__recent">Recent Activity</h2>
+      <div class="home__posts">
+        {#for post in site.collections.posts.featured(2)}
+        <article class="home-card">
+          <a class="home-card__title" href="{=post.url}">{=post.title}</a>
+          <div class="home-card__date">{=post.date.format('MMMM d, yyyy')}</div>
+          {#include partials/post-tags tags=post.data.tags class="home-card__tags" /}
+          <a class="button home-card__more" href="{=post.url}">Read more</a>
+        </article>
+        {/for}
+      </div>
+    </section>
+  </div>
+  <aside class="home__portrait">
+    <img src="{=site.image('ben.png')}" alt="Benjamin Bulk">
+  </aside>
+</main>

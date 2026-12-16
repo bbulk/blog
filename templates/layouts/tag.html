@@ -1,0 +1,14 @@
+---
+layout: main
+tagging:
+  collection: posts
+  link: /tag/:tag/
+---
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<div class="listing">
+  <h1 class="listing__title">#{=page.data.tag}</h1>
+  {#for post in site.collections.get(page.data.tagCollection)}
+    {#include partials/post-card post=post /}
+  {/for}
+</div>

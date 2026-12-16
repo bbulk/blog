@@ -1,0 +1,7 @@
+<article class="post-card">
+  <a class="post-card__title" href="{=post.url}">{=post.title}</a>
+  <div class="post-card__date">{=post.date.format('MMMM d, yyyy')}</div>
+  {#include partials/post-tags tags=post.data.tags class="post-card__tags" /}
+  <p class="post-card__excerpt">{=post.description.wordLimit(20)}</p>
+  <a class="button button--small" href="{=post.url}">Read More</a>
+</article>

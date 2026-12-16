@@ -1,0 +1,18 @@
+<aside class="sidebar">
+  <div class="sidebar__profile">
+    <img class="sidebar__ring" src="{=site.image('avatar-ring.png')}" alt="">
+    <img class="sidebar__avatar" src="{=site.image('avatar.png')}" alt="Benjamin Bulk - Java Developer">
+    <div class="sidebar__identity">
+      <div class="sidebar__name">Benjamin Bulk</div>
+      {#include partials/social-links /}
+    </div>
+  </div>
+  <p class="sidebar__tagline">Java Engineer, Cake Enthusiast</p>
+  <div class="sidebar__tags">
+    <div class="sidebar__tags-title">popular tags</div>
+    {#for tag in site.collections.posts.popularTags(8)}
+      <a href="/tag/{=tag}/">#{=tag}</a>
+    {/for}
+  </div>
+  <img class="sidebar__logo" src="{=site.image('b-logo.png')}" alt="">
+</aside>

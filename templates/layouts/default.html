@@ -1,0 +1,23 @@
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  {#seo page site /}
+  {#favicon site /}
+  {#rss site /}
+  {#bundle /}
+</head>
+<body{#if page.data.body-class??} class="{=page.data.body-class}"{/if}>
+  {#include partials/icons /}
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="{=site.url}">Start</a>
+      <a href="{=site.url('blog-overview/')}">Blog</a>
+    </nav>
+  </header>
+  {#insert /}
+</body>
+</html>

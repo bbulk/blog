@@ -1,0 +1,11 @@
+---
+title: Blog
+link: /blog-overview/
+layout: main
+---
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<div class="listing">
+  {#for post in site.collections.posts}
+    {#include partials/post-card post=post /}
+  {/for}
+</div>

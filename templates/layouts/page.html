@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{@io.quarkiverse.roq.frontmatter.runtime.model.Page page}
+{@io.quarkiverse.roq.frontmatter.runtime.model.Site site}
+<main class="page">
+  <hr class="rule">
+  <h1 class="page__title">{=page.title}</h1>
+  <div class="page__body">
+    {#insert /}
+  </div>
+  <hr class="rule">
+</main>
