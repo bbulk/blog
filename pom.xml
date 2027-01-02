@@ -15,8 +15,8 @@
         <quarkus.platform.version>4.0.2</quarkus.platform.version>
         <roq.version>2.2.1</roq.version>
         <highlight.js.version>11.13.0</highlight.js.version>
-        <fontsource-open-sans.version>5.3.1</fontsource-open-sans.version>
-        <fontsource-source-sans-3.version>5.3.2</fontsource-source-sans-3.version>
+        <fontsource-open-sans.version>6.0.0</fontsource-open-sans.version>
+        <fontsource-source-sans-3.version>6.0.0</fontsource-source-sans-3.version>
     </properties>
 
     <dependencyManagement>
